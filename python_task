@@ -1,0 +1,44 @@
+Tell me real time scenario where I can use python scripting for aws devops role:
+
+1)I want to list unused docker images in ecr via puyhon script.
+2) Scenario: Automated EC2 Backup and Cleanup Script
+Problem:
+
+You manage a production environment in AWS. There are several EC2 instances running critical workloads. Your team needs a solution to:
+
+Automatically take snapshots of attached EBS volumes daily.
+
+Retain snapshots for only 7 days to reduce storage cost.
+
+Send a Slack/Email notification of the success/failure of the backup operation.
+
+3) when your EC2 instances are part of an Auto Scaling Group (ASG) in AWS, their IPs can change dynamically as instances are launched or terminated based on load. That makes using Ansible's static inventory impossible, so you need a dynamic inventory script that.
+
+4) to list out unused s3 buckets aws via python script.
+
+An "unused" bucket can be defined in multiple ways. This script checks for the two most common criteria:
+
+No Objects: The bucket has zero objects.
+
+No Recent Access: The bucket has objects, but none have been accessed (read from or written to) within a specified number of days.
+
+5) To list unused Load Balancers (ELBs/ALBs/NLBs) in AWS using a Python script.
+Criteria for "Unused" Load Balancers:
+
+No target instances or target groups attached.
+
+No listeners configured.
+
+No DNS activity (optional – requires CloudWatch metrics).
+
+Older than X days and no traffic (optional).
+6) Scenario: Automated Disaster Recovery Drill for RDS.
+7) Developing a script to manage canary deployments with automatic rollback based on CloudWatch alarms.
+8) Implementing a cost optimization script to identify and delete unused EBS volumes and old ECR images. 
+9) Creating a dynamic inventory script for Ansible that groups EC2 instances based on AWS tags.
+10) Building a custom CloudWatch dashboard by aggregating metrics from Lambda, API Gateway, and RDS.
+11) Orchestrating a blue-green deployment by managing ASGs, ELBs, and Route 53 DNS updates.
+12) The Problem
+You have a global application served by CloudFront (which uses ACM in the us-east-1 region only) and regional Application Load Balancers (ALBs) in multiple other regions (e.g., eu-west-1, ap-northeast-1). Your SSL/TLS certificate is issued and managed in a single region, but your resources in other regions cannot use it directly.
+
+The Challenge: How do you ensure the same certificate is available and renewed everywhere, consistently and automatically, without manual effort?
