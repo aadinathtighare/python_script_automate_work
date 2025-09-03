@@ -1,0 +1,34 @@
+1) Process monitoring tools for Linux?   -->top , htop ,  #Shows real-time CPU, memory usage, process IDs.
+
+2) To check Running Processes ?
+ps aux | less                # View all processes
+ps aux --sort=-%mem | head   # Top memory-consuming processes
+ps aux --sort=-%cpu | head   # Top CPU-consuming processes
+
+3) Kill Forcefully (if normal kill doesn't work)  #kill -9 PID
+
+4) Check Disk Usage ?   # df -Th  #Shows how much disk space is used and available on filesystems.
+
+5) Check disk (volume)  Folder Sizes ?    #du -sh /var/log  #Shows how much space a directory and its contents are using.
+
+6) Check Disk Partitions?  # lsblk        #Lists block devices (disks and partitions).
+
+7) telnet – Test connectivity to a specific host and port?   # telnet google.com 80
+
+8) nc (netcat) – Swiss Army knife for networking?    # nc -zv google.com 80
+-z = scan mode (don't send data)
+-v = verbose
+
+9) netstat -tuln --> View network connections, routing tables, etc     --> -t = TCP, -u = UDP, -l = listening, -n = numeric
+
+10) ss –> Socket Statistics  #ss -tuln
+
+11) nslookup  --> Name Server Lookup --> Resolves domain names to IP addresses (and vice versa)-->Queries DNS records (A, AAAA, MX, TXT, etc.). 
+
+12) lscpu – Display CPU Architecture Info.
+13)lsmem – Display Memory Range Info
+
+14) free -h   --> Shows free/used memory (summary)
+
+
+  
