@@ -42,3 +42,5 @@ Older than X days and no traffic (optional).
 You have a global application served by CloudFront (which uses ACM in the us-east-1 region only) and regional Application Load Balancers (ALBs) in multiple other regions (e.g., eu-west-1, ap-northeast-1). Your SSL/TLS certificate is issued and managed in a single region, but your resources in other regions cannot use it directly.
 
 The Challenge: How do you ensure the same certificate is available and renewed everywhere, consistently and automatically, without manual effort?
+
+13) I want to start & stop jenkins server in midnight via python script.
